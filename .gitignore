@@ -1,0 +1,7 @@
+__pycache__/
+my_personal_data/
+*.bak
+*.current_bak
+Preparation Agent.png
+.DS_Store
+.cursor/
