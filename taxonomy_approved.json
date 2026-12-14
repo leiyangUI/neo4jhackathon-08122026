@@ -1,0 +1,219 @@
+{
+  "version": "0.2-seed",
+  "note": "Approved taxonomy. The app reads this file; changing the taxonomy means editing this file, not the code. 'origin' says where each entry comes from: framework_v0.2 = taken from the framework document; draft_grouping = grouping proposed in this seed, to be confirmed.",
+
+  "dimensions": {
+    "Entity": {
+      "definition": "An identifiable, referable thing: a person, organization, place, object or other thing that can be pointed to.",
+      "stored_as": "node"
+    },
+    "Event": {
+      "definition": "Something that happens, is happening, is planned, or is to be done.",
+      "stored_as": "node"
+    },
+    "Concept": {
+      "definition": "An abstract meaning that is neither a referable thing nor an occurrence: what something is about, why it is done, or under what conditions.",
+      "stored_as": "node"
+    }
+  },
+
+  "annotation_dimensions": {
+    "Attribute": {
+      "definition": "A described property of a node, event or relationship, with a value (date, status, amount, name).",
+      "stored_as": "node property"
+    },
+    "Role": {
+      "definition": "What a person or entity does in one particular situation or event (participant, organizer, recipient). Context-dependent, never an identity.",
+      "stored_as": "relationship context"
+    },
+    "Domain": {
+      "definition": "A broad area of life or activity a record relates to (career, family, finance, health). One record may relate to several.",
+      "stored_as": "tag on a record"
+    }
+  },
+
+  "reserved_subjects": {
+    "User": {
+      "instance_of": "Person",
+      "definition": "The system's root subject: the person using the system. Created only by the system. It is an instance of Person, not a separate type."
+    }
+  },
+
+  "types": {
+    "Person": {
+      "parent": "Entity", "origin": "framework_v0.2",
+      "definition": "A human individual.",
+      "boundary": "Includes named or identifiable individuals and referable individuals such as 'my mother'. Excludes groups (Organization) and situational roles such as 'participant' (Role).",
+      "examples": ["Camille", "a parent", "a colleague"]
+    },
+    "Organization": {
+      "parent": "Entity", "origin": "framework_v0.2",
+      "definition": "An organized institution, company, association or group.",
+      "boundary": "Excludes the building it occupies (Place) and events it hosts. An ad hoc set of people with no organizational identity stays unresolved.",
+      "examples": ["APEC", "an employer", "a school"]
+    },
+    "Place": {
+      "parent": "Entity", "origin": "framework_v0.2",
+      "definition": "A geographic location or identifiable physical venue.",
+      "boundary": "Excludes an organization located there and a journey to it (Travel).",
+      "examples": ["Paris", "a station", "an office"]
+    },
+    "Object": {
+      "parent": "Entity", "origin": "framework_v0.2",
+      "definition": "A physical thing.",
+      "boundary": "Excludes digital or recorded items and services (see Resource, Document).",
+      "examples": ["a phone", "a bicycle", "a suitcase"]
+    },
+    "Resource": {
+      "parent": "Entity", "origin": "framework_v0.2",
+      "definition": "Something available or used to support an activity or goal.",
+      "boundary": "Where a physical item matters mainly as a possession, it is an Object. Resolve by the item's role in context, or leave at Entity.",
+      "examples": ["a transport service", "a room"]
+    },
+    "Document": {
+      "parent": "Resource", "origin": "draft_grouping", "status": "draft",
+      "definition": "A recorded body of information treated as an item: a file, letter, form or ticket.",
+      "boundary": "A Document is a kind of Resource. The information it contains is a Topic or Subject, not the Document itself.",
+      "examples": ["a form", "a train ticket", "a contract"]
+    },
+    "Project": {
+      "parent": "Entity", "origin": "framework_v0.2",
+      "definition": "A sustained undertaking with an intended outcome.",
+      "boundary": "Not an Object or Resource: it is something being carried out, not something owned or used. Excludes a single Task and an intention with no undertaking (Goal). Placement under Entity follows the framework document and is open to revision.",
+      "examples": ["a career project", "a renovation project"]
+    },
+
+    "Interaction": {
+      "parent": "Event", "abstract": true, "origin": "draft_grouping", "status": "draft",
+      "definition": "Events defined by an exchange between parties.",
+      "boundary": "Abstract group: not assigned directly when a more specific type is supported."
+    },
+    "Meeting": {
+      "parent": "Interaction", "origin": "framework_v0.2",
+      "definition": "A planned or actual interaction between people.",
+      "boundary": "Emphasis on the interaction. A purely logistical time slot is an Appointment.",
+      "examples": ["a counselling meeting", "a team meeting"]
+    },
+    "Appointment": {
+      "parent": "Interaction", "origin": "framework_v0.2",
+      "definition": "An arranged time to meet or receive a service.",
+      "boundary": "Emphasis on the arrangement or service. The same occurrence may also be a Meeting; keep the better-supported reading and the original wording.",
+      "examples": ["a professional appointment"]
+    },
+    "Workshop": {
+      "parent": "Interaction", "origin": "framework_v0.2",
+      "definition": "A structured session for collaborative or practical work.",
+      "boundary": "Emphasis on joint or hands-on work. A one-way class is a LearningActivity unless collaborative work is described.",
+      "examples": ["a project review workshop", "a pottery workshop"]
+    },
+    "Communication": {
+      "parent": "Interaction", "origin": "framework_v0.2",
+      "definition": "An exchange or attempted exchange of information.",
+      "boundary": "Excludes the person or organization communicated with.",
+      "examples": ["a phone call", "a message"]
+    },
+    "PlannedAction": {
+      "parent": "Event", "abstract": true, "origin": "draft_grouping", "status": "draft",
+      "definition": "Events that are intended or yet to be done rather than already occurred.",
+      "boundary": "Abstract group: not assigned directly when a more specific type is supported."
+    },
+    "Task": {
+      "parent": "PlannedAction", "origin": "framework_v0.2",
+      "definition": "An action that needs to be completed.",
+      "boundary": "A single action. A sustained undertaking is a Project; a mere intention is a Goal.",
+      "examples": ["booking tickets", "submitting a form"]
+    },
+    "Plan": {
+      "parent": "PlannedAction", "origin": "framework_v0.2",
+      "definition": "An intended course of action or set of future activities.",
+      "boundary": "Not every future action is a confirmed Plan.",
+      "examples": ["a travel plan", "a preparation plan"]
+    },
+    "Travel": {
+      "parent": "Event", "origin": "framework_v0.2",
+      "definition": "Movement between locations as an activity or journey.",
+      "boundary": "Excludes the destination (Place) and the vehicle (Object or Resource).",
+      "examples": ["a train journey", "a trip"]
+    },
+    "Celebration": {
+      "parent": "Event", "origin": "framework_v0.2",
+      "definition": "An event held to mark an occasion.",
+      "boundary": "Excludes the occasion itself, which may be an Attribute or Topic.",
+      "examples": ["a birthday celebration", "an anniversary"]
+    },
+    "LearningActivity": {
+      "parent": "Event", "origin": "framework_v0.2",
+      "definition": "An activity undertaken to learn or practise.",
+      "boundary": "May overlap with Workshop; resolve by described meaning.",
+      "examples": ["a class", "a training session"]
+    },
+
+    "Aboutness": {
+      "parent": "Concept", "abstract": true, "origin": "draft_grouping", "status": "draft",
+      "definition": "Concepts that say what something concerns.",
+      "boundary": "Abstract group: not assigned directly when a more specific type is supported."
+    },
+    "Topic": {
+      "parent": "Aboutness", "origin": "framework_v0.2",
+      "definition": "What something is about.",
+      "boundary": "General aboutness. A specific thing an activity or task concerns is a Subject.",
+      "examples": ["career counselling", "project review"]
+    },
+    "Subject": {
+      "parent": "Aboutness", "origin": "framework_v0.2",
+      "definition": "What an activity, discussion or task concerns.",
+      "boundary": "Tied to a particular activity. It may point to an entity but is not itself that entity.",
+      "examples": ["a project", "train tickets", "an application"]
+    },
+    "Intention": {
+      "parent": "Concept", "abstract": true, "origin": "draft_grouping", "status": "draft",
+      "definition": "Concepts that say why something is done or what is aimed at.",
+      "boundary": "Abstract group: not assigned directly when a more specific type is supported."
+    },
+    "Purpose": {
+      "parent": "Intention", "origin": "framework_v0.2",
+      "definition": "Why an activity is undertaken.",
+      "boundary": "Attached to a particular activity. A lasting intended outcome of the person is a Goal.",
+      "examples": ["to review a project", "to arrange a family reunion"]
+    },
+    "Goal": {
+      "parent": "Intention", "origin": "framework_v0.2",
+      "definition": "An intended outcome.",
+      "boundary": "Not a Task (an action) or a Project (an undertaking).",
+      "examples": ["find a job", "complete a project"]
+    },
+    "Condition": {
+      "parent": "Concept", "abstract": true, "origin": "draft_grouping", "status": "draft",
+      "definition": "Concepts that shape or limit choices.",
+      "boundary": "Abstract group: not assigned directly when a more specific type is supported."
+    },
+    "Preference": {
+      "parent": "Condition", "origin": "framework_v0.2",
+      "definition": "A stated or established liking or choice tendency.",
+      "boundary": "A tendency, not a hard limit (Constraint). Needs a stated or repeated basis; a single choice is not yet a Preference.",
+      "examples": ["prefers trains", "prefers morning meetings"]
+    },
+    "Constraint": {
+      "parent": "Condition", "origin": "framework_v0.2",
+      "definition": "A condition that limits possible choices.",
+      "boundary": "A limit, not a liking (Preference).",
+      "examples": ["a budget limit", "a time restriction"]
+    }
+  },
+
+  "relations": {
+    "participates_in": {"source": ["Person", "Organization"], "target": ["Event"], "definition": "A person or organization takes part in an event."},
+    "organized_by": {"source": ["Event"], "target": ["Person", "Organization"], "definition": "An event is organized by a person or organization."},
+    "works_at": {"source": ["Person"], "target": ["Organization"], "definition": "A person works at an organization."},
+    "has_professional_role": {"source": ["Person"], "target": [], "definition": "A person has a professional role."},
+    "has_family_relationship": {"source": ["Person"], "target": ["Person"], "definition": "Two people have a family relationship."},
+    "takes_place_at": {"source": ["Event"], "target": ["Place"], "definition": "An event takes place at a place."},
+    "located_in": {"source": ["Entity"], "target": ["Place"], "definition": "An entity is geographically located in a place."},
+    "has_purpose": {"source": ["Event"], "target": ["Concept"], "definition": "An event or task has a purpose."},
+    "concerns": {"source": ["Event"], "target": [], "definition": "An event, discussion or task concerns a subject."},
+    "precedes": {"source": ["Event"], "target": ["Event"], "definition": "One event occurs before another."},
+    "follows": {"source": ["Event"], "target": ["Event"], "definition": "One event follows another."},
+    "part_of": {"source": [], "target": [], "definition": "An item is part of a larger activity or structure."},
+    "originates_from": {"source": ["Event"], "target": [], "definition": "An event or communication originates from a source or place."}
+  }
+}

@@ -5,3 +5,11 @@ my_personal_data/
 Preparation Agent.png
 .DS_Store
 .cursor/
+temp/
+memory_events.jsonl
+memory_event_versions.json
+type_proposals.jsonl
+qa_evidence_report.md
+memory_event_versions.json
+type_proposals.jsonl
+qa_evidence_report.md
