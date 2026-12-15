@@ -1,0 +1,3523 @@
+{
+ "model": "ministral-3:8b",
+ "provider": "ollama",
+ "report": [
+  {
+   "case": 1,
+   "text": "I have a pottery workshop with Camille in Lyon on December 10.",
+   "modes": {
+    "cold": [
+     {
+      "seconds": 40.5,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Pottery Workshop",
+         "type": "Workshop",
+         "raw_type": "Workshop",
+         "alt_types": [
+          "LearningActivity"
+         ],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "December 10",
+          "Domain": "Personal"
+         },
+         "evidence": "pottery workshop"
+        },
+        {
+         "name": "Camille",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Camille"
+        },
+        {
+         "name": "Lyon",
+         "type": "Place",
+         "raw_type": "Place",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Lyon"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "Pottery Workshop",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "I have a pottery workshop"
+        },
+        {
+         "source": "Camille",
+         "relation": "participates_in",
+         "target": "Pottery Workshop",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "pottery workshop with Camille"
+        },
+        {
+         "source": "Pottery Workshop",
+         "relation": "takes_place_at",
+         "target": "Lyon",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "in Lyon"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Personal",
+          "evidence": "pottery workshop"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /workshop/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/workshop/ is Workshop|LearningActivity",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /camille/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/camille/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /lyon/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/lyon/ is Place",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "Me -[participates_in]-> workshop",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "camille -[participates_in]-> workshop",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "workshop -[takes_place_at]-> lyon",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Structure",
+        "label": "/workshop/ carries 'december' as an attribute",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /december/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^dec/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": true,
+        "detail": "would be downgraded to RELATED_TO: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ],
+    "warm": [
+     {
+      "seconds": 21.9,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "pottery workshop with Camille in Lyon",
+         "type": "Workshop",
+         "raw_type": "Workshop",
+         "alt_types": [
+          "LearningActivity"
+         ],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "December 10",
+          "Location": "Lyon",
+          "Domain": "Personal"
+         },
+         "evidence": "pottery workshop with Camille in Lyon"
+        },
+        {
+         "name": "Camille",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Camille"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "pottery workshop with Camille in Lyon",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "I have a pottery workshop with Camille"
+        },
+        {
+         "source": "Camille",
+         "relation": "organized_by",
+         "target": "pottery workshop with Camille in Lyon",
+         "role": "organizer",
+         "temporal": "future",
+         "inference": "inferred",
+         "grounded": true,
+         "evidence": "pottery workshop with Camille"
+        },
+        {
+         "source": "pottery workshop with Camille in Lyon",
+         "relation": "takes_place_at",
+         "target": "Lyon",
+         "role": "",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "in Lyon"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Personal",
+          "evidence": "pottery workshop"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /workshop/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/workshop/ is Workshop|LearningActivity",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /camille/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/camille/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /lyon/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/lyon/ is Place",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "Me -[participates_in]-> workshop",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "camille -[participates_in]-> workshop",
+        "ok": false,
+        "detail": "got organized_by"
+       },
+       {
+        "cat": "Relations",
+        "label": "workshop -[takes_place_at]-> lyon",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Structure",
+        "label": "/workshop/ carries 'december' as an attribute",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /december/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^dec/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": false,
+        "detail": "would be downgraded to RELATED_TO: ['Camille(Person) -[organized_by]-> pottery workshop with Camille in Lyon(Workshop)']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "case": 2,
+   "text": "My mother called from Lyon about booking train tickets for the family reunion.",
+   "modes": {
+    "cold": [
+     {
+      "seconds": 37.7,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Mother",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "My mother"
+        },
+        {
+         "name": "Lyon",
+         "type": "Place",
+         "raw_type": "Place",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Lyon"
+        },
+        {
+         "name": "Family reunion",
+         "type": "Celebration",
+         "raw_type": "Celebration",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Domain": "Family"
+         },
+         "evidence": "family reunion"
+        },
+        {
+         "name": "Booking train tickets",
+         "type": "Task",
+         "raw_type": "Task",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Domain": "Family"
+         },
+         "evidence": "booking train tickets"
+        },
+        {
+         "name": "Call from Lyon",
+         "type": "Communication",
+         "raw_type": "Communication",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Domain": "Family"
+         },
+         "evidence": "called from Lyon"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Mother",
+         "relation": "originates_from",
+         "target": "Lyon",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "called from Lyon"
+        },
+        {
+         "source": "Mother",
+         "relation": "participates_in",
+         "target": "Call from Lyon",
+         "role": "initiator",
+         "temporal": "past",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "My mother called"
+        },
+        {
+         "source": "Me",
+         "relation": "has_family_relationship",
+         "target": "Mother",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "My mother"
+        },
+        {
+         "source": "Booking train tickets",
+         "relation": "part_of",
+         "target": "Family reunion",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "booking train tickets for the family reunion"
+        },
+        {
+         "source": "Mother",
+         "relation": "participates_in",
+         "target": "Booking train tickets",
+         "role": "organizer",
+         "temporal": "future",
+         "inference": "inferred",
+         "grounded": true,
+         "evidence": "booking train tickets for the family reunion"
+        },
+        {
+         "source": "Call from Lyon",
+         "relation": "concerns",
+         "target": "Booking train tickets",
+         "role": "",
+         "temporal": "",
+         "inference": "inferred",
+         "grounded": true,
+         "evidence": "booking train tickets for the family reunion"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [
+         {
+          "item": "Me",
+          "reason": "the speaker is the user node 'Me', not an item"
+         }
+        ],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Family",
+          "evidence": "mother, family reunion"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /mother/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/mother/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /lyon/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/lyon/ is Place",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /call/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/call/ is Communication",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /booking|ticket/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/booking|ticket/ is Task",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /reunion/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/reunion/ is Celebration|Event|Subject",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "Me -[has_family_relationship]-> mother",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "mother -[participates_in]-> call",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "call -[originates_from]-> lyon",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Relations",
+        "label": "call -[concerns]-> booking|ticket|reunion",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^me's/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^me /",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": false,
+        "detail": "would be downgraded to RELATED_TO: ['Mother(Person) -[originates_from]-> Lyon(Place)']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ],
+    "warm": [
+     {
+      "seconds": 35.0,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "mother",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "FamilyRelationship": "mother"
+         },
+         "evidence": "My mother"
+        },
+        {
+         "name": "Lyon",
+         "type": "Place",
+         "raw_type": "Place",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "from Lyon"
+        },
+        {
+         "name": "booking train tickets",
+         "type": "Task",
+         "raw_type": "Task",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Domain": "Family, Travel"
+         },
+         "evidence": "booking train tickets"
+        },
+        {
+         "name": "family reunion",
+         "type": "Celebration",
+         "raw_type": "Celebration",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Domain": "Family, Travel"
+         },
+         "evidence": "family reunion"
+        }
+       ],
+       "edges": [
+        {
+         "source": "mother",
+         "relation": "communicates_with",
+         "target": "Me",
+         "role": "initiator",
+         "temporal": "past",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "My mother called"
+        },
+        {
+         "source": "mother",
+         "relation": "has_family_relationship",
+         "target": "Me",
+         "role": "",
+         "temporal": "current",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "My mother"
+        },
+        {
+         "source": "Lyon",
+         "relation": "located_in",
+         "target": "mother",
+         "role": "",
+         "temporal": "current",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "called from Lyon"
+        },
+        {
+         "source": "mother",
+         "relation": "participates_in",
+         "target": "family reunion",
+         "role": "organizer",
+         "temporal": "future",
+         "inference": "inferred",
+         "grounded": true,
+         "evidence": "family reunion"
+        },
+        {
+         "source": "Me",
+         "relation": "concerns",
+         "target": "booking train tickets",
+         "role": "",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "booking train tickets for the family reunion"
+        },
+        {
+         "source": "booking train tickets",
+         "relation": "part_of",
+         "target": "family reunion",
+         "role": "",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "booking train tickets for the family reunion"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Family",
+          "evidence": "mother called ... family reunion"
+         },
+         {
+          "name": "Travel",
+          "evidence": "booking train tickets"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /mother/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/mother/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /lyon/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/lyon/ is Place",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /call/ recognised",
+        "ok": false,
+        "detail": "nodes: ['mother', 'Lyon', 'booking train tickets', 'family reunion']"
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /booking|ticket/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/booking|ticket/ is Task",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /reunion/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/reunion/ is Celebration|Event|Subject",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "Me -[has_family_relationship]-> mother",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "mother -[participates_in]-> call",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Relations",
+        "label": "call -[originates_from]-> lyon",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Relations",
+        "label": "call -[concerns]-> booking|ticket|reunion",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^me's/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^me /",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": false,
+        "detail": "not in taxonomy: ['communicates_with']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": false,
+        "detail": "would be downgraded to RELATED_TO: ['Lyon(Place) -[located_in]-> mother(Person)', 'Me(Person) -[concerns]-> booking train tickets(Task)']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "case": 3,
+   "text": "Camille, a senior counsellor at APEC, will meet me in Paris tomorrow to discuss my career plan.",
+   "modes": {
+    "cold": [
+     {
+      "seconds": 40.9,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Camille",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Occupation": "senior counsellor"
+         },
+         "evidence": "Camille, a senior counsellor"
+        },
+        {
+         "name": "APEC",
+         "type": "Organization",
+         "raw_type": "Organization",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "a senior counsellor at APEC"
+        },
+        {
+         "name": "Paris",
+         "type": "Place",
+         "raw_type": "Place",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "in Paris"
+        },
+        {
+         "name": "Meeting",
+         "type": "Meeting",
+         "raw_type": "Meeting",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "inferred",
+         "grounded": false,
+         "attributes": {
+          "Domain": "Career"
+         },
+         "evidence": "will meet me ... to discuss my career plan"
+        },
+        {
+         "name": "Career Plan",
+         "type": "Subject",
+         "raw_type": "Subject",
+         "alt_types": [
+          "Topic"
+         ],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "discuss my career plan"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Camille",
+         "relation": "works_at",
+         "target": "APEC",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "a senior counsellor at APEC"
+        },
+        {
+         "source": "Camille",
+         "relation": "has_professional_role",
+         "target": "Meeting",
+         "role": "counsellor",
+         "temporal": "",
+         "inference": "inferred",
+         "grounded": false,
+         "evidence": "Camille, a senior counsellor ... will meet me ... to discuss my career plan"
+        },
+        {
+         "source": "Camille",
+         "relation": "participates_in",
+         "target": "Meeting",
+         "role": "organizer",
+         "temporal": "future",
+         "inference": "inferred",
+         "grounded": false,
+         "evidence": "Camille ... will meet me ..."
+        },
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "Meeting",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "inferred",
+         "grounded": false,
+         "evidence": "Camille ... will meet me ..."
+        },
+        {
+         "source": "Meeting",
+         "relation": "takes_place_at",
+         "target": "Paris",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "in Paris"
+        },
+        {
+         "source": "Meeting",
+         "relation": "has_purpose",
+         "target": "Career Plan",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "to discuss my career plan"
+        },
+        {
+         "source": "Meeting",
+         "relation": "concerns",
+         "target": "Career Plan",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "to discuss my career plan"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [
+         {
+          "item": "Meeting",
+          "evidence": "will meet me ... to discuss my career plan"
+         },
+         {
+          "edge": "Camille -[has_professional_role]-> Meeting",
+          "evidence": "Camille, a senior counsellor ... will meet me ... to discuss my career plan"
+         },
+         {
+          "edge": "Camille -[participates_in]-> Meeting",
+          "evidence": "Camille ... will meet me ..."
+         },
+         {
+          "edge": "Me -[participates_in]-> Meeting",
+          "evidence": "Camille ... will meet me ..."
+         }
+        ],
+        "domains": [
+         {
+          "name": "Career",
+          "evidence": ""
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /camille/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/camille/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /apec/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/apec/ is Organization",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /paris/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/paris/ is Place",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /meet/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/meet/ is Meeting|Appointment",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /plan/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/plan/ is Plan|Goal|Project|Subject|Topic",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "camille -[works_at]-> apec",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "Me -[participates_in]-> meet",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "meet -[takes_place_at]-> paris",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Structure",
+        "label": "/camille/ carries 'counsel' as an attribute",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /tomorrow/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /counsel/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": true,
+        "detail": "would be downgraded to RELATED_TO: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": false,
+        "detail": "quote not found for ['Meeting', 'Camille->Meeting', 'Camille->Meeting', 'Me->Meeting']"
+       }
+      ]
+     }
+    ],
+    "warm": [
+     {
+      "seconds": 41.2,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Camille",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Occupation": "senior counsellor",
+          "works_at": "APEC"
+         },
+         "evidence": "Camille, a senior counsellor at APEC"
+        },
+        {
+         "name": "APEC",
+         "type": "Organization",
+         "raw_type": "Organization",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "a senior counsellor at APEC"
+        },
+        {
+         "name": "Paris",
+         "type": "Place",
+         "raw_type": "Place",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "in Paris"
+        },
+        {
+         "name": "career counselling meeting with Camille",
+         "type": "Meeting",
+         "raw_type": "Meeting",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "tomorrow",
+          "Domain": "Career"
+         },
+         "evidence": "will meet me in Paris tomorrow to discuss my career plan"
+        },
+        {
+         "name": "career plan",
+         "type": "Topic",
+         "raw_type": "Topic",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "discuss my career plan"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Camille",
+         "relation": "has_professional_role",
+         "target": "career counselling meeting with Camille",
+         "role": "counsellor",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Camille, a senior counsellor at APEC"
+        },
+        {
+         "source": "Camille",
+         "relation": "works_at",
+         "target": "APEC",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "a senior counsellor at APEC"
+        },
+        {
+         "source": "APEC",
+         "relation": "has_professional_role",
+         "target": "Camille",
+         "role": "employer",
+         "temporal": "",
+         "inference": "inferred",
+         "grounded": true,
+         "evidence": "a senior counsellor at APEC"
+        },
+        {
+         "source": "Paris",
+         "relation": "takes_place_at",
+         "target": "career counselling meeting with Camille",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "in Paris"
+        },
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "career counselling meeting with Camille",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "will meet me in Paris tomorrow"
+        },
+        {
+         "source": "Camille",
+         "relation": "participates_in",
+         "target": "career counselling meeting with Camille",
+         "role": "organizer",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "will meet me in Paris tomorrow"
+        },
+        {
+         "source": "career counselling meeting with Camille",
+         "relation": "concerns",
+         "target": "career plan",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "discuss my career plan"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Career",
+          "evidence": ""
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /camille/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/camille/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /apec/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/apec/ is Organization",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /paris/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/paris/ is Place",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /meet/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/meet/ is Meeting|Appointment",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /plan/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/plan/ is Plan|Goal|Project|Subject|Topic",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "camille -[works_at]-> apec",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "Me -[participates_in]-> meet",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "meet -[takes_place_at]-> paris",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Structure",
+        "label": "/camille/ carries 'counsel' as an attribute",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /tomorrow/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /counsel/",
+        "ok": false,
+        "detail": "found ['career counselling meeting with Camille']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": false,
+        "detail": "would be downgraded to RELATED_TO: ['APEC(Organization) -[has_professional_role]-> Camille(Person)', 'Paris(Place) -[takes_place_at]-> career counselling meeting with Camille(Meeting)']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "case": 4,
+   "text": "Réunion avec Sophie chez Airbus à Toulouse le 15 janvier.",
+   "modes": {
+    "cold": [
+     {
+      "seconds": 30.1,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Sophie",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Sophie"
+        },
+        {
+         "name": "Airbus",
+         "type": "Organization",
+         "raw_type": "Organization",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Airbus"
+        },
+        {
+         "name": "Toulouse",
+         "type": "Place",
+         "raw_type": "Place",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "January 15"
+         },
+         "evidence": "Toulouse"
+        },
+        {
+         "name": "Meeting",
+         "type": "Meeting",
+         "raw_type": "Meeting",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "January 15",
+          "Domain": "Professional"
+         },
+         "evidence": "Réunion"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "Meeting",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Réunion avec Sophie"
+        },
+        {
+         "source": "Sophie",
+         "relation": "participates_in",
+         "target": "Meeting",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Réunion avec Sophie"
+        },
+        {
+         "source": "Meeting",
+         "relation": "takes_place_at",
+         "target": "Airbus",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "chez Airbus"
+        },
+        {
+         "source": "Airbus",
+         "relation": "located_in",
+         "target": "Toulouse",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "chez Airbus à Toulouse"
+        },
+        {
+         "source": "Meeting",
+         "relation": "takes_place_at",
+         "target": "Toulouse",
+         "role": "",
+         "temporal": "",
+         "inference": "inferred",
+         "grounded": true,
+         "evidence": "chez Airbus à Toulouse"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Professional",
+          "evidence": "Réunion avec Sophie chez Airbus"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /reunion/ recognised",
+        "ok": false,
+        "detail": "nodes: ['Sophie', 'Airbus', 'Toulouse', 'Meeting']"
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /sophie/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/sophie/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /airbus/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/airbus/ is Organization",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /toulouse/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/toulouse/ is Place",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "sophie -[participates_in]-> reunion",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Relations",
+        "label": "reunion -[takes_place_at]-> toulouse",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /janvier/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^15/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^meeting/",
+        "ok": false,
+        "detail": "found ['Meeting']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": false,
+        "detail": "would be downgraded to RELATED_TO: ['Meeting(Meeting) -[takes_place_at]-> Airbus(Organization)']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ],
+    "warm": [
+     {
+      "seconds": 31.4,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Sophie",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Sophie"
+        },
+        {
+         "name": "Airbus",
+         "type": "Organization",
+         "raw_type": "Organization",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Airbus"
+        },
+        {
+         "name": "Toulouse",
+         "type": "Place",
+         "raw_type": "Place",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Toulouse"
+        },
+        {
+         "name": "meeting with Sophie at Airbus",
+         "type": "Meeting",
+         "raw_type": "Meeting",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "January 15",
+          "Domain": "Career, Professional"
+         },
+         "evidence": "Réunion avec Sophie chez Airbus"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "meeting with Sophie at Airbus",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Réunion avec Sophie chez Airbus"
+        },
+        {
+         "source": "Sophie",
+         "relation": "participates_in",
+         "target": "meeting with Sophie at Airbus",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Réunion avec Sophie chez Airbus"
+        },
+        {
+         "source": "meeting with Sophie at Airbus",
+         "relation": "takes_place_at",
+         "target": "Airbus",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "chez Airbus"
+        },
+        {
+         "source": "Airbus",
+         "relation": "located_in",
+         "target": "Toulouse",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Toulouse"
+        },
+        {
+         "source": "meeting with Sophie at Airbus",
+         "relation": "takes_place_at",
+         "target": "Toulouse",
+         "role": "",
+         "temporal": "",
+         "inference": "inferred",
+         "grounded": true,
+         "evidence": "Toulouse"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Career",
+          "evidence": "Airbus"
+         },
+         {
+          "name": "Professional",
+          "evidence": "Airbus"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /reunion/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/reunion/ is Meeting|Appointment",
+        "ok": false,
+        "detail": "got family reunion:Celebration"
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /sophie/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/sophie/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /airbus/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/airbus/ is Organization",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /toulouse/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/toulouse/ is Place",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "sophie -[participates_in]-> reunion",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Relations",
+        "label": "reunion -[takes_place_at]-> toulouse",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /janvier/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^15/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^meeting/",
+        "ok": false,
+        "detail": "found ['meeting with Sophie at Airbus']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": false,
+        "detail": "would be downgraded to RELATED_TO: ['meeting with Sophie at Airbus(Meeting) -[takes_place_at]-> Airbus(Organization)']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "case": 5,
+   "text": "明天下午在巴黎和Camille开会，讨论APEC的项目。",
+   "modes": {
+    "cold": [
+     {
+      "seconds": 33.9,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Paris",
+         "type": "Place",
+         "raw_type": "Place",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "明天下午"
+         },
+         "evidence": "在巴黎"
+        },
+        {
+         "name": "Camille",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Camille"
+        },
+        {
+         "name": "APEC",
+         "type": "Organization",
+         "raw_type": "Organization",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "APEC的项目"
+        },
+        {
+         "name": "Meeting",
+         "type": "Meeting",
+         "raw_type": "Meeting",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "明天下午",
+          "Domain": "Career"
+         },
+         "evidence": "开会"
+        },
+        {
+         "name": "APEC Project",
+         "type": "Project",
+         "raw_type": "Project",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Domain": "Career"
+         },
+         "evidence": "APEC的项目"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "Meeting",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "inferred",
+         "grounded": false,
+         "evidence": "我明天下午开会"
+        },
+        {
+         "source": "Camille",
+         "relation": "participates_in",
+         "target": "Meeting",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "和Camille开会"
+        },
+        {
+         "source": "Meeting",
+         "relation": "takes_place_at",
+         "target": "Paris",
+         "role": "",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "在巴黎"
+        },
+        {
+         "source": "Meeting",
+         "relation": "has_purpose",
+         "target": "APEC Project",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "讨论APEC的项目"
+        },
+        {
+         "source": "APEC Project",
+         "relation": "concerns",
+         "target": "APEC",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "APEC的项目"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [
+         {
+          "edge": "Me -[participates_in]-> Meeting",
+          "evidence": "我明天下午开会"
+         }
+        ],
+        "domains": [
+         {
+          "name": "Career",
+          "evidence": "APEC的项目"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /开会|会议/ recognised",
+        "ok": false,
+        "detail": "nodes: ['Paris', 'Camille', 'APEC', 'Meeting', 'APEC Project']"
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /camille/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/camille/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /巴黎/ recognised",
+        "ok": false,
+        "detail": "nodes: ['Paris', 'Camille', 'APEC', 'Meeting', 'APEC Project']"
+       },
+       {
+        "cat": "Relations",
+        "label": "Me -[participates_in]-> 开会|会议",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Relations",
+        "label": "开会|会议 -[takes_place_at]-> 巴黎",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /paris/",
+        "ok": false,
+        "detail": "found ['Paris']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /明天/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /下午/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": false,
+        "detail": "would be downgraded to RELATED_TO: ['Meeting(Meeting) -[has_purpose]-> APEC Project(Project)', 'APEC Project(Project) -[concerns]-> APEC(Organization)']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": false,
+        "detail": "quote not found for ['Me->Meeting']"
+       }
+      ]
+     }
+    ],
+    "warm": [
+     {
+      "seconds": 33.1,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "meeting in Paris with Camille",
+         "type": "Meeting",
+         "raw_type": "Meeting",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "tomorrow afternoon",
+          "Location": "Paris",
+          "Domain": "Career"
+         },
+         "evidence": "明天下午在巴黎和Camille开会"
+        },
+        {
+         "name": "APEC project",
+         "type": "Project",
+         "raw_type": "Project",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Domain": "Career"
+         },
+         "evidence": "讨论APEC的项目"
+        },
+        {
+         "name": "Camille",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Camille"
+        },
+        {
+         "name": "Paris",
+         "type": "Place",
+         "raw_type": "Place",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "在巴黎"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "meeting in Paris with Camille",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "inferred",
+         "grounded": false,
+         "evidence": "明天下午...开会"
+        },
+        {
+         "source": "Camille",
+         "relation": "participates_in",
+         "target": "meeting in Paris with Camille",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "和Camille开会"
+        },
+        {
+         "source": "meeting in Paris with Camille",
+         "relation": "takes_place_at",
+         "target": "Paris",
+         "role": "",
+         "temporal": "",
+         "inference": "inferred",
+         "grounded": false,
+         "evidence": "在巴黎开会"
+        },
+        {
+         "source": "meeting in Paris with Camille",
+         "relation": "concerns",
+         "target": "APEC project",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "讨论APEC的项目"
+        },
+        {
+         "source": "APEC project",
+         "relation": "originates_from",
+         "target": "APEC",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "APEC的项目"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [
+         {
+          "edge": "Me -[participates_in]-> meeting in Paris with Camille",
+          "evidence": "明天下午...开会"
+         },
+         {
+          "edge": "meeting in Paris with Camille -[takes_place_at]-> Paris",
+          "evidence": "在巴黎开会"
+         }
+        ],
+        "domains": [
+         {
+          "name": "Career",
+          "evidence": "APEC的项目"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /开会|会议/ recognised",
+        "ok": false,
+        "detail": "nodes: ['meeting in Paris with Camille', 'APEC project', 'Camille', 'Paris']"
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /camille/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/camille/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /巴黎/ recognised",
+        "ok": false,
+        "detail": "nodes: ['meeting in Paris with Camille', 'APEC project', 'Camille', 'Paris']"
+       },
+       {
+        "cat": "Relations",
+        "label": "Me -[participates_in]-> 开会|会议",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Relations",
+        "label": "开会|会议 -[takes_place_at]-> 巴黎",
+        "ok": false,
+        "detail": "no edge between them"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /paris/",
+        "ok": false,
+        "detail": "found ['meeting in Paris with Camille', 'Paris']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /明天/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /下午/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": false,
+        "detail": "would be downgraded to RELATED_TO: ['APEC project(Project) -[originates_from]-> APEC(Organization)']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": false,
+        "detail": "quote not found for ['Me->meeting in Paris with Camille', 'meeting in Paris with Camille->Paris']"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "case": 6,
+   "text": "Camille works at APEC.",
+   "modes": {
+    "cold": [
+     {
+      "seconds": 11.0,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Camille",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Camille"
+        },
+        {
+         "name": "APEC",
+         "type": "Organization",
+         "raw_type": "Organization",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "APEC"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Camille",
+         "relation": "works_at",
+         "target": "APEC",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Camille works at APEC"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Career",
+          "evidence": ""
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /camille/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/camille/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /apec/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/apec/ is Organization",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "camille -[works_at]-> apec",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge to the speaker",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "at most 2 nodes",
+        "ok": true,
+        "detail": "2: ['Camille', 'APEC']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": true,
+        "detail": "would be downgraded to RELATED_TO: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ],
+    "warm": [
+     {
+      "seconds": 11.7,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Camille",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Camille"
+        },
+        {
+         "name": "APEC",
+         "type": "Organization",
+         "raw_type": "Organization",
+         "alt_types": [],
+         "salience": "detail",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "APEC"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Camille",
+         "relation": "works_at",
+         "target": "APEC",
+         "role": "",
+         "temporal": "",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Camille works at APEC."
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Career",
+          "evidence": "works at"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /camille/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/camille/ is Person",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Recognition",
+        "label": "item /apec/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/apec/ is Organization",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Relations",
+        "label": "camille -[works_at]-> apec",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge to the speaker",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "at most 2 nodes",
+        "ok": true,
+        "detail": "2: ['Camille', 'APEC']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": true,
+        "detail": "would be downgraded to RELATED_TO: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "case": 7,
+   "text": "I prefer to avoid evening meetings.",
+   "modes": {
+    "cold": [
+     {
+      "seconds": 10.2,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "evening meetings",
+         "type": "Meeting",
+         "raw_type": "Meeting",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "TimeOfDay": "evening",
+          "Domain": "Work"
+         },
+         "evidence": "evening meetings"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "has_constraint",
+         "target": "evening meetings",
+         "role": "",
+         "temporal": "current",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "I prefer to avoid evening meetings"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Work",
+          "evidence": "meetings"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /evening|meeting|avoid/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/evening|meeting|avoid/ is Preference|Constraint",
+        "ok": false,
+        "detail": "got evening meetings:Meeting"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no Person node invented",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no Place node invented",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no Organization node invented",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "at most 2 edges",
+        "ok": true,
+        "detail": "1"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": false,
+        "detail": "not in taxonomy: ['has_constraint']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": true,
+        "detail": "would be downgraded to RELATED_TO: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ],
+    "warm": [
+     {
+      "seconds": 12.1,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "evening meetings",
+         "type": "Concept",
+         "raw_type": "Concept",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Occupation": "meetings"
+         },
+         "evidence": "evening meetings"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "has_preference",
+         "target": "evening meetings",
+         "role": "",
+         "temporal": "current",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "I prefer to avoid evening meetings"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Work",
+          "evidence": "meetings"
+         },
+         {
+          "name": "Personal",
+          "evidence": "prefer"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /evening|meeting|avoid/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/evening|meeting|avoid/ is Preference|Constraint",
+        "ok": false,
+        "detail": "got evening meetings:Concept, career counselling meeting:Meeting, career counselling meeting with Camille:Meeting"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no Person node invented",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no Place node invented",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no Organization node invented",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "at most 2 edges",
+        "ok": true,
+        "detail": "1"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": false,
+        "detail": "not in taxonomy: ['has_preference']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": true,
+        "detail": "would be downgraded to RELATED_TO: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "case": 8,
+   "text": "Dentist appointment on March 3 at 10:00.",
+   "modes": {
+    "cold": [
+     {
+      "seconds": 12.3,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Dentist Appointment",
+         "type": "Appointment",
+         "raw_type": "Appointment",
+         "alt_types": [
+          "Meeting"
+         ],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "March 3",
+          "Time": "10:00",
+          "Domain": "Health"
+         },
+         "evidence": "Dentist appointment on March 3 at 10:00"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "Dentist Appointment",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Dentist appointment on March 3 at 10:00"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Health",
+          "evidence": ""
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /dentist|appointment/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/dentist|appointment/ is Appointment",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Structure",
+        "label": "/dentist|appointment/ carries 'march' as an attribute",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /march/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /10:00/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^3$/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "at most 3 nodes",
+        "ok": true,
+        "detail": "1: ['Dentist Appointment']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": true,
+        "detail": "would be downgraded to RELATED_TO: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ],
+    "warm": [
+     {
+      "seconds": 13.0,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Dentist appointment",
+         "type": "Appointment",
+         "raw_type": "Appointment",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "March 3",
+          "Time": "10:00",
+          "Domain": "Health"
+         },
+         "evidence": "Dentist appointment on March 3 at 10:00"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "Dentist appointment",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Dentist appointment on March 3 at 10:00"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Health",
+          "evidence": ""
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Recognition",
+        "label": "item /dentist|appointment/ recognised",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Classification",
+        "label": "/dentist|appointment/ is Appointment",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Structure",
+        "label": "/dentist|appointment/ carries 'march' as an attribute",
+        "ok": true,
+        "detail": ""
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /march/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /10:00/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node named /^3$/",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "at most 3 nodes",
+        "ok": true,
+        "detail": "1: ['Dentist appointment']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": true,
+        "detail": "would be downgraded to RELATED_TO: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "case": 9,
+   "text": "Lyon is my cousin, and next week I am travelling to Lyon.",
+   "modes": {
+    "cold": [
+     {
+      "seconds": 22.7,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Lyon",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "Lyon is my cousin"
+        },
+        {
+         "name": "Travel",
+         "type": "Travel",
+         "raw_type": "Travel",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "next week",
+          "Domain": "Family, Travel"
+         },
+         "evidence": "I am travelling to Lyon"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "has_family_relationship",
+         "target": "Lyon",
+         "role": "",
+         "temporal": "current",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Lyon is my cousin"
+        },
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "Travel",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "I am travelling to Lyon"
+        },
+        {
+         "source": "Travel",
+         "relation": "originates_from",
+         "target": "Lyon",
+         "role": "",
+         "temporal": "future",
+         "inference": "inferred",
+         "grounded": true,
+         "evidence": "I am travelling to Lyon"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Family",
+          "evidence": "my cousin"
+         },
+         {
+          "name": "Travel",
+          "evidence": "travelling"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Structure",
+        "label": "two different 'lyon' nodes (Person+Place)",
+        "ok": false,
+        "detail": "types found: ['Person']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": true,
+        "detail": "would be downgraded to RELATED_TO: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ],
+    "warm": [
+     {
+      "seconds": 26.1,
+      "result": {
+       "error": null,
+       "nodes": [
+        {
+         "name": "Lyon",
+         "type": "Person",
+         "raw_type": "Person",
+         "alt_types": [],
+         "salience": "primary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "FamilyRelationship": "cousin"
+         },
+         "evidence": "Lyon is my cousin"
+        },
+        {
+         "name": "Lyon",
+         "type": "Place",
+         "raw_type": "Place",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {},
+         "evidence": "I am travelling to Lyon"
+        },
+        {
+         "name": "travel to Lyon",
+         "type": "Travel",
+         "raw_type": "Travel",
+         "alt_types": [],
+         "salience": "secondary",
+         "inference": "explicit",
+         "grounded": true,
+         "attributes": {
+          "Date": "next week",
+          "Domain": "Family, Travel"
+         },
+         "evidence": "I am travelling to Lyon"
+        }
+       ],
+       "edges": [
+        {
+         "source": "Me",
+         "relation": "has_family_relationship",
+         "target": "Lyon",
+         "role": "",
+         "temporal": "current",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "Lyon is my cousin"
+        },
+        {
+         "source": "travel to Lyon",
+         "relation": "takes_place_at",
+         "target": "Lyon",
+         "role": "",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "I am travelling to Lyon"
+        },
+        {
+         "source": "Me",
+         "relation": "participates_in",
+         "target": "travel to Lyon",
+         "role": "participant",
+         "temporal": "future",
+         "inference": "explicit",
+         "grounded": true,
+         "evidence": "I am travelling to Lyon"
+        }
+       ],
+       "proposals": [],
+       "notes": {
+        "rejected_items": [],
+        "rejected_edges": [],
+        "rerouted": [],
+        "ungrounded": [],
+        "domains": [
+         {
+          "name": "Family",
+          "evidence": "Lyon is my cousin"
+         },
+         {
+          "name": "Travel",
+          "evidence": "I am travelling to Lyon"
+         }
+        ],
+        "taxonomy_version": "0.2-seed",
+        "engine": "Ollama (ministral-3:8b)"
+       }
+      },
+      "checks": [
+       {
+        "cat": "Structure",
+        "label": "two different 'lyon' nodes (Person+Place)",
+        "ok": true,
+        "detail": "types found: ['Person', 'Place']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no node for the speaker or a bare number",
+        "ok": true,
+        "detail": "found []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every relation is in the taxonomy",
+        "ok": true,
+        "detail": "not in taxonomy: []"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "no edge points outside the recognised items",
+        "ok": true,
+        "detail": "0 dangling"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "relation endpoint types match the taxonomy",
+        "ok": false,
+        "detail": "would be downgraded to RELATED_TO: ['Me(Person) -[has_family_relationship]-> Lyon(Place)']"
+       },
+       {
+        "cat": "Hygiene",
+        "label": "every quote is really in the input",
+        "ok": true,
+        "detail": "quote not found for []"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
